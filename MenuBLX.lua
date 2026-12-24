@@ -11,7 +11,7 @@ local TEST_2P_SECONDS = 2 * 60 -- 120 giây
 local GET_KEY_URL = "https://vuotlinkkey.netlify.app"
 local VALID_SECONDS = 12 * 3600
 local MAX_WRONG_TRIES = 3
-local SCRIPT_URL = "https://raw.githubusercontent.com/Tamdz-2011/BloxFruits/refs/heads/main/TamdzVCL.lua"
+local SCRIPT_URL = "https://raw.githubusercontent.com/Tamdz-2011/BloxFruits/refs/heads/main/Tamlatao.lua"
 local SAVE_FILE = "TamdzHub-BloxFruitPremium_Key.json"
 
 local function signString(str)

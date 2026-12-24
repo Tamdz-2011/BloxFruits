@@ -1,29 +1,3 @@
-repeat task.wait() until game:IsLoaded() and game:GetService("Players").LocalPlayer
-
-local PlaceId = game.PlaceId
-local Sea1Ids = { [2753915549] = true }
-local Sea2Ids = { [4442272183] = true }
-local Sea3Ids = { [7449423635] = true }
-
-World1, World2, World3 = false, false, false
-
-if Sea1Ids[PlaceId] then
-    World1 = true
-elseif Sea2Ids[PlaceId] then
-    World2 = true
-elseif Sea3Ids[PlaceId] then
-    World3 = true
-else
-    local map = workspace:FindFirstChild("Map")
-    if map and map:FindFirstChild("Dressrosa") then
-        World2 = true
-    elseif map and (map:FindFirstChild("TikiOutpost") or map:FindFirstChild("CakeLoaf")) then
-        World3 = true
-    else
-        World1 = true
-    end
-end
-
 
 function CheckQuest() 
     MyLevel = game:GetService("Players").LocalPlayer.Data.Level.Value
